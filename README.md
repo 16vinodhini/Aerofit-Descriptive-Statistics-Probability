@@ -232,3 +232,4 @@ The analysis highlights differences in customer profiles and product usage acros
 - [Product Usage Analysis](Visualizations/product_usage_analysis.png)
 - [Correlation Heatmap](Visualizations/correlation_heatmap.png)
 - [Customer Segmentation](Visualizations/customer_segmentation.png)
+- 📄 [View Complete Project Report (PDF)](Vinodhini.C_Aerofit_treadmill.pdf)
