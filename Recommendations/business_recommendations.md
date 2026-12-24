@@ -1,33 +1,34 @@
-# Aerofit – Business Recommendations
+# Aerofit Business Insights
 
-# 1. Promote KP281
+# 1. Product Distribution
 
-- Focus on customers looking for an entry-level treadmill.
-- Highlight its popularity among the 180 customers analysed.
-- Use beginner-friendly marketing campaigns.
+- KP281 accounts for 80 customers (44.44%).
+- KP481 accounts for 60 customers (33.33%).
+- KP781 accounts for 40 customers (22.22%).
+- KP281 has the highest customer count.
 
-# 2. Premium Marketing for KP781
+# 2. Customer Income
 
-- Target customer groups with higher average income.
-- Highlight features relevant to frequent treadmill users.
-- Consider premium product campaigns.
+- KP781 customers have the highest average income ($75,441.58).
+- KP281 customers have an average income of $46,418.02.
+- KP481 customers have an average income of $48,973.65.
 
-# 3. Position KP481 as a Balanced Option
+# 3. Product Usage
 
-- Present KP481 as an alternative for customers comparing products.
-- Communicate its product benefits clearly.
+- KP781 customers report the highest average weekly usage (4.78 days).
+- KP281 and KP481 customers report approximately 3 days of average weekly usage.
 
-# 4. Customer-Based Marketing
+# 4. Fitness and Weekly Miles
 
-- Consider age, income, fitness ratings and expected usage when designing campaigns.
-- Use customer profiles to personalise product recommendations.
+- KP781 customers report higher average fitness levels and weekly miles.
+- Fitness level and weekly miles show a positive relationship.
 
-# 5. Data-Driven Decisions
+# 5. Business Interpretation
 
-- Monitor product preferences and customer trends.
-- Regularly analyse customer feedback and sales data.
-- Evaluate marketing performance using measurable KPIs.
+- KP281 has the largest customer base.
+- KP781 attracts customers with higher average income and usage.
+- Different customer profiles may require different product marketing strategies.
 
 # Conclusion
 
-Aerofit can use customer data to improve product positioning, marketing strategies and customer targeting.
+The analysis highlights differences in customer demographics, income, fitness levels, and product usage across Aerofit's treadmill products.
