@@ -80,3 +80,27 @@ Aerofit-Customer-Segmentation/
 # 10. Conclusion
 
 This project demonstrates how customer data can be analysed to understand product preferences and support data-driven marketing decisions.
+
+# AI-Assisted Approach
+
+# Generative AI tools were used to support the project workflow.
+
+- Used AI to understand dataset features and analysis requirements.
+- Used AI to assist with Python code generation and debugging.
+- Used AI to explain statistical concepts and EDA findings.
+- Explored AI-assisted customer segmentation approaches.
+- Verified calculations and insights against the original dataset.
+
+# Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+- Generative AI
+
+# Project Outcome
+
+The project explores customer demographics, treadmill product preferences, purchasing patterns and probability to generate data-driven business insights and recommendations.
