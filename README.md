@@ -175,3 +175,49 @@ The silhouette score was used to compare cluster configurations. The selected tw
 - Statistical interpretation
 - Business insight generation
 - Validation of AI-generated suggestions
+
+# Aerofit Customer Analysis
+
+# Project Overview
+
+This project analyzes customer data from Aerofit's treadmill products (KP281, KP481, and KP781) to understand customer demographics, purchasing patterns, product preferences, and customer segments.
+
+# Business Problem
+
+Aerofit wants to understand how customer characteristics and fitness habits differ across treadmill products. These insights can help the business improve product positioning and marketing strategies.
+
+# Dataset
+
+- 180 customer records
+- 9 columns
+- Three treadmill products: KP281, KP481, and KP781
+
+# Tools and Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Statistics and Probability
+
+# Key Findings
+
+- KP281 has the highest number of customers (80).
+- KP781 customers have the highest average income.
+- KP781 customers report higher average usage and weekly miles.
+- Fitness level and weekly miles show a positive relationship.
+
+# Project Structure
+
+- "Dataset/" – Original dataset
+- "Python_Analysis/" – Python analysis scripts
+- "Visualizations/" – Project charts
+- "Business_Insights/" – Business findings
+- "Recommendations/" – Business recommendations
+- "AI_Analysis/" – AI prompts and validation notes
+
+# Conclusion
+
+The analysis highlights differences in customer profiles and product usage across Aerofit's treadmill categories. These findings can support more informed product positioning and customer-targeting decisions.
