@@ -104,3 +104,38 @@ This project demonstrates how customer data can be analysed to understand produc
 # Project Outcome
 
 The project explores customer demographics, treadmill product preferences, purchasing patterns and probability to generate data-driven business insights and recommendations.
+
+# Machine Learning – Customer Segmentation
+
+K-Means clustering was applied to identify customer groups based on six numerical features:
+
+- Age
+- Education
+- Usage
+- Fitness
+- Income
+- Miles
+
+# Model Development
+
+- StandardScaler was used for feature scaling.
+- K-Means clustering was tested with 2 to 6 clusters.
+- Silhouette Score was used to evaluate clustering quality.
+- Two clusters achieved the highest silhouette score (0.4314) among the tested options.
+
+# Customer Segments
+
+Metric| Segment 0| Segment 1
+Customers| 141| 39
+Average Income| 47,616.77| 75,783.56
+Average Usage| 3.07| 4.85
+Average Fitness| 2.93| 4.69
+Average Miles| 83.94| 172.79
+
+# Key Insight
+
+The analysis identified two groups with different income, fitness and expected usage patterns.
+
+# Evaluation
+
+The silhouette score was used to compare cluster configurations. The selected two-cluster solution is the best among the tested values, not necessarily the globally optimal segmentation.
