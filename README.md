@@ -139,3 +139,39 @@ The analysis identified two groups with different income, fitness and expected u
 # Evaluation
 
 The silhouette score was used to compare cluster configurations. The selected two-cluster solution is the best among the tested values, not necessarily the globally optimal segmentation.
+
+# Python Analysis
+
+1. 01_data_understanding.py
+2. 02_customer_demographic_analysis.py
+3. 03_product_analysis.py
+4. 04_purchase_pattern_analysis.py
+5. 05_probability_analysis.py
+6. 06_customer_segmentation.py
+7. 07_kmeans_customer_clustering.py
+8. 08_customer_segmentation_visualization.py
+9. 09_correlation_heatmap.py
+10. 10_product_distribution.py
+11. 11_income_by_product.py
+
+# Visualizations
+
+- Product Distribution
+- Average Income by Product
+- Customer Correlation Heatmap
+- K-Means Customer Segmentation
+
+# Machine Learning
+
+- K-Means Clustering
+- Feature Scaling
+- Silhouette Score Evaluation
+- Customer Segment Profiling
+
+# AI-Assisted Workflow
+
+- AI-assisted Python development
+- Code debugging
+- Statistical interpretation
+- Business insight generation
+- Validation of AI-generated suggestions
