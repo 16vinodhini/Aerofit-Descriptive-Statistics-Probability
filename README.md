@@ -221,3 +221,16 @@ Aerofit wants to understand how customer characteristics and fitness habits diff
 # Conclusion
 
 The analysis highlights differences in customer profiles and product usage across Aerofit's treadmill categories. These findings can support more informed product positioning and customer-targeting decisions.
+
+# Project Visualizations
+
+All charts are available in the "Visualizations" (Visualizations/) folder.
+
+1. "Product Distribution" (Visualizations/product_distribution.png)
+2. "Income by Product" (Visualizations/income_by_product.png)
+3. "Customer Segmentation" (Visualizations/customer_segmentation.png)
+4. "Correlation Heatmap" (Visualizations/correlation_heatmap.png)
+5. "Product Usage Analysis" (Visualizations/product_usage_analysis.png)
+6. "Age Distribution" (Visualizations/age_distribution_by_product.png)
+7. "Fitness by Product" (Visualizations/fitness_by_product.png)
+8. "Gender Distribution" (Visualizations/gender_distribution_by_product.png)
