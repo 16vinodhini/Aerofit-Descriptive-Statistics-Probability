@@ -2,43 +2,48 @@
 
 # 1. Dataset Overview
 
-- The dataset contains 180 customers and 9 columns.
-- No missing values were identified.
-- Customer information includes demographics, income, fitness and treadmill usage.
+- Total customers: 180
+- Total columns: 9
+- Missing values: 0
+- Products: KP281, KP481 and KP781
 
 # 2. Product Distribution
 
-- KP281 has the highest number of customers (80).
-- KP481 has 60 customers.
-- KP781 has 40 customers.
-- KP281 is the most frequently selected treadmill.
+- KP281: 80 customers (44.44%)
+- KP481: 60 customers (33.33%)
+- KP781: 40 customers (22.22%)
 
-# 3. Customer Demographics
+KP281 has the highest customer count.
 
-- Average customer age is approximately 29 years.
-- Most customers are between 20 and 40 years old.
-- Average annual income is approximately $53,720.
+# 3. Customer Analysis
 
-# 4. Product and Customer Preferences
+- Average customer age: 28.79 years
+- Average annual income: $53,719.58
+- Average weekly usage: 3.46 times
+- Average weekly miles: 103.19
 
-- KP781 customers generally have higher income levels.
-- KP781 customers show higher fitness levels.
-- KP281 attracts more beginner-level customers.
-- Male customers represent a larger share of KP781 buyers.
+# 4. Product-wise Analysis
 
-# 5. Customer Behaviour
+Product| Avg. Income| Avg. Usage| Avg. Fitness| Avg. Miles
+KP281| 46,418.02| 3.09| 2.96| 82.79
+KP481| 48,973.65| 3.07| 2.90| 87.93
+KP781| 75,441.58| 4.78| 4.62| 166.90
 
-- Average weekly treadmill usage is approximately 3.46 times.
-- Average weekly mileage is approximately 103 miles.
-- Usage and mileage show a positive relationship.
+# 5. Correlation Findings
 
-# 6. Probability Analysis
+- Fitness and Miles: 0.79
+- Usage and Miles: 0.76
+- Income and Miles: 0.54
 
-- KP281 purchase probability: 44.44%.
-- KP481 purchase probability: 33.33%.
-- KP781 purchase probability: 22.22%.
-- Male customers have a higher conditional probability of purchasing KP781 than female customers.
+These variables show positive correlations.
 
-# 7. Business Takeaway
+# 6. Business Interpretation
 
-Customer income, fitness level and product preferences show useful patterns across the three treadmill models. These patterns can support customer segmentation and targeted marketing.
+- KP281 has the largest customer base.
+- KP781 customers have the highest average income.
+- KP781 customers report higher expected usage and fitness ratings.
+- KP281 and KP481 have relatively similar customer profiles.
+
+# Conclusion
+
+The analysis identifies differences in customer profiles and product preferences. These findings can support customer segmentation and marketing decisions.
