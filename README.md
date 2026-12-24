@@ -232,4 +232,4 @@ The analysis highlights differences in customer profiles and product usage acros
 - [Product Usage Analysis](Visualizations/product_usage_analysis.png)
 - [Correlation Heatmap](Visualizations/correlation_heatmap.png)
 - [Customer Segmentation](Visualizations/customer_segmentation.png)
-- 📄 [View Complete Project Report (PDF)](Vinodhini.C_Aerofit_treadmill.pdf)
+- https://github.com/16vinodhini/Aerofit-Descriptive-Statistics-Probability/blob/8bff5b32f1270d9a5d9b1eedbaf00684bad6057a/Aerofit%20%20Descriptive%20statistics%20%26%20Probability.pdf
