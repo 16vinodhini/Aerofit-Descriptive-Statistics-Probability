@@ -1,29 +1,33 @@
 # Aerofit – Business Recommendations
 
-# 1. Promote KP281 to Beginners
+# 1. Promote KP281
 
-Target first-time treadmill buyers with affordable offers and beginner-friendly guidance.
+- Focus on customers looking for an entry-level treadmill.
+- Highlight its popularity among the 180 customers analysed.
+- Use beginner-friendly marketing campaigns.
 
-# 2. Focus on Premium Marketing for KP781
+# 2. Premium Marketing for KP781
 
-Promote KP781 by highlighting its advanced features and performance benefits to customers with higher income and fitness levels.
+- Target customer groups with higher average income.
+- Highlight features relevant to frequent treadmill users.
+- Consider premium product campaigns.
 
 # 3. Position KP481 as a Balanced Option
 
-Market KP481 as a middle-range option for regular fitness users seeking a balance between features and affordability.
+- Present KP481 as an alternative for customers comparing products.
+- Communicate its product benefits clearly.
 
-#  4. Use Customer Segmentation
+# 4. Customer-Based Marketing
 
-Develop marketing campaigns based on customer income, age, fitness level and weekly usage.
+- Consider age, income, fitness ratings and expected usage when designing campaigns.
+- Use customer profiles to personalise product recommendations.
 
-# 5. Personalised Product Recommendations
+# 5. Data-Driven Decisions
 
-Recommend suitable treadmill models based on customers' fitness goals and usage preferences.
-
-# 6. Flexible Payment Options
-
-Consider instalment plans for premium products to make them more accessible.
+- Monitor product preferences and customer trends.
+- Regularly analyse customer feedback and sales data.
+- Evaluate marketing performance using measurable KPIs.
 
 # Conclusion
 
-Using customer data to understand product preferences can help Aerofit improve marketing strategies, product positioning and customer engagement.
+Aerofit can use customer data to improve product positioning, marketing strategies and customer targeting.
